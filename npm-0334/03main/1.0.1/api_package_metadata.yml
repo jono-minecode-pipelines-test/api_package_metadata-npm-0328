@@ -1,0 +1,45 @@
+{
+    "name": "03main",
+    "version": "1.0.1",
+    "description": "",
+    "main": "main.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "03main@1.0.1",
+    "_nodeVersion": "10.13.0",
+    "_npmVersion": "6.10.0",
+    "dist": {
+        "integrity": "sha512-/9XfxXWpHfeqb9o1m6uK/N7BESoP5RpPH9fxxh3DL9SbwuQMtVAveKwbrcXJEYA+v/Turec9LBAt1+6/y5HgCg==",
+        "shasum": "1fc50fbcdd58052e022020e30e4b1a66efa84d7e",
+        "tarball": "https://registry.npmjs.org/03main/-/03main-1.0.1.tgz",
+        "fileCount": 3,
+        "unpackedSize": 381,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdJhveCRA9TVsSAnZWagAAfQQQAIj+fvllJj2TRjr4Eb+S\n/jF4cHM/P5NCt7/wGal0N+nRS/vO3n5QIepj+K3BFGnNGr9qCUSj6hhK9m41\nXvoN2mdPlUJY0ODcmajmtOwsxwAhAt/xVCmFP/FHOY/On/D6Jx7Cps7KwvKk\ndHOCitQ5zxRFxfTd7LUkmgQW+754oeYmcMkOk/wJROk7ANQbZ3S+akpXc4fk\nHp0WiFgC/UYnPhpC7byIlR9sIaqvYQZvPYDZ34+nemoBlR/PxQr94nn+GloV\nFUZkokvOYnz5ntwakR2dxQ3vbSQxwjQiae9IspUS64dPXD8ns8XTOiHHaaz6\ndPxjlMxyS1CeH/uDR6lRBdcbDP+zVdrBTfZaAf4oGbQv6giseUfNymM74DsI\n+1rQJHzKdxRNuTKxF40lyuZCw38imktXUo34pRCpBhLUt50uT67zRwJGg1bO\nCKpWM5z5qboljTaGuIntAfwuMP34U4qPzc7NbiSh09hLsr5p8NssT4BTjbcU\nPyCMj67QRPQPvspwxHTkNs00mJqhn4Z50Wy3JQ/+759VxnoFOIpQD3vynBqU\ny1aF8VLeyGgHqx8D6SsG7CgWe1K+cJozcExapsL1EOkGtgzc7siZHHNU0pI0\nGs1cwtDX8r//opGeTIA9Y185oyMLTReB88PAEigOHWjsKEDtErcx/3oBlvrP\nTkuB\r\n=iNcU\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQD8/t/+iKGkgjwqaNFRXV3+dX0lHXnKQIhsDtx4tBW2tAIhALU0fnQ5nYzBSTM6o6BxyrNjeooYRfRRHsjhIENO6dbg"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "eyal_r",
+            "email": "eyalr26@gmail.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "eyal_r",
+        "email": "eyalr26@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03main_1.0.1_1562778589437_0.3381122695366354"
+    },
+    "_hasShrinkwrap": false
+}

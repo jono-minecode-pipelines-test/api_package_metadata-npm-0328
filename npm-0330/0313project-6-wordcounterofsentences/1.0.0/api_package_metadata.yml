@@ -1,0 +1,55 @@
+{
+    "name": "0313project-6-wordcounterofsentences",
+    "version": "1.0.0",
+    "type": "module",
+    "bin": {
+        "0313project-6-wordcounterofsentences": "index.js"
+    },
+    "description": "This is a simple cli word counter.",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.19"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "0313project-6-wordcounterofsentences@1.0.0",
+    "gitHead": "ad8a47f641de90bbf5d72627b3831ab81fd5734f",
+    "_nodeVersion": "21.1.0",
+    "_npmVersion": "10.2.0",
+    "dist": {
+        "integrity": "sha512-ORjEN9YEwemHN67qPiHB9+pWz0pVX28Tzml12gIl7SguskGkAl3l91rllxMPnlL79mSbgF40Tr1E7TqohnPR+g==",
+        "shasum": "dbb1401dd0156ab10d6b0efbac643c6f902d05cf",
+        "tarball": "https://registry.npmjs.org/0313project-6-wordcounterofsentences/-/0313project-6-wordcounterofsentences-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13581,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCID0uyyqiOnVnK2laovg19adNIOFetCOQPL+Jqr9yjNW1AiBu4nDRc0PnYZVXVU1k+GUrvAvf7QV95rXYnJT/6k9K0g=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "m.aliasif12",
+        "email": "alisilat125@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "m.aliasif12",
+            "email": "alisilat125@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0313project-6-wordcounterofsentences_1.0.0_1713471429568_0.1474377917033134"
+    },
+    "_hasShrinkwrap": false
+}

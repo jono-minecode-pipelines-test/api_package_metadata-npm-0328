@@ -1,0 +1,48 @@
+{
+    "name": "04-test",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "04-test@1.0.0",
+    "_nodeVersion": "14.16.0",
+    "_npmVersion": "6.14.11",
+    "dist": {
+        "integrity": "sha512-b2HipfdjYKqcZzsU2DVeawQngm0kx7WjSgNGOoH5rcmlP+FfIe14eeelvlF+Pp93JrY7M0BrnVen+nBLAfcSBQ==",
+        "shasum": "7d86b9458216b1da8a7902a83a09ef071f4abf43",
+        "tarball": "https://registry.npmjs.org/04-test/-/04-test-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 398,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDUr9mGeMR9lCcSfOrQAqXoHKv/RHJ9qNu5xaM3VguKNAiEA6dJbz/QUmFtYJLj/v27337rWlAcl/aQnrqwmc9tHw4I="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiVTNFACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmoHlQ//RKqmRc0JB/IGRNK38SnNntQVh6RTnDS3Y71eaeFX0RUKrflm\r\nedP1c0snfLlGVykmXt46XTNlKS60nTUb7zRuPFR4P4a5N9NYFFVUZEZ4rSQ2\r\nZmHsTn6E6pBKGgeojHSX+VmWRfakk+EI9rOz9NYzoEABjqHuVmuHZBsjEBNn\r\n5uBdkZcFUcttUnub8/Cuw6epvjNFYokg/Zq0lt1ix0yfaCYNBIyruW9cyg8G\r\nozuplW58itRrUZv0AWw4VoSkVKWwJPOdUIkkeCl1aG9cY+JPYEz+Uxk0JX/X\r\nCn6dlXDmdW2CANm6fFMsv8SNchab33H2Jt6AhD58uj6w/4x8PY8aL2zYQPaF\r\narlf2ZovWpTvG3bQGFn752tXxzbCMDIit+E/Q1ab/n4eRhKlMAjJIiZ3IDm4\r\n3UfIjTxKJVRaYnwv/+J0TsXqDQopx3I//shlUBuRWuRMA45QISoAgSCgJ5fK\r\nEktRy9sNIPso+FD8TX/RvI/b5bSVOp37cfBdV99o9DagilRfzdJmThOJ+nCu\r\nof9yTDIg7vpjt2OjCHXoSEU923999MMNWvDMKhbtSIIElx1kqM5nKYzyTDJW\r\nB9IrNxiVF85FQSQglCSSa18u5toGlNe9FDX9BCKlsxXW4GaduLJnPZortN+g\r\nPxs5jequnh23Abl00K11pyqg7zFMHiR6trw=\r\n=oqtm\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "zhounan222",
+        "email": "852390974@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zhounan222",
+            "email": "852390974@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04-test_1.0.0_1649750853732_0.40085139670301073"
+    },
+    "_hasShrinkwrap": false
+}

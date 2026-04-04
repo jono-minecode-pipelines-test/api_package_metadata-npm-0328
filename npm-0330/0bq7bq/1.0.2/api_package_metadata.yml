@@ -1,0 +1,45 @@
+{
+    "name": "0bq7bq",
+    "version": "1.0.2",
+    "description": "0bq7bq",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "josephlopez986f"
+    },
+    "license": "ISC",
+    "_id": "0bq7bq@1.0.2",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-iABOAIurQKzIKoySyl8CuIOdYBQj1Be/YbFrRWPK5KHzh7KiscCNulmFhG+8/YJZkCTTp2vm/vAmY1ILUaWA7w==",
+        "shasum": "3320c64bd441ee7c48b4451a322fa47279245a02",
+        "tarball": "https://registry.npmjs.org/0bq7bq/-/0bq7bq-1.0.2.tgz",
+        "fileCount": 2,
+        "unpackedSize": 758,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDXAvXVY4fWG8BqWX6cgRy97dVQAuIIZxuYa9rNPvauBwIgLDwA2tCLwq/wH+PxHN/H+hBcrgyVOxF/aZcTvsI4vUg="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "josephlopez986f",
+        "email": "josephlopez986f@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "josephlopez986f",
+            "email": "josephlopez986f@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0bq7bq_1.0.2_1683369122534_0.007046164921565623"
+    },
+    "_hasShrinkwrap": false
+}

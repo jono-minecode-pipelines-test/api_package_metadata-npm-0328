@@ -1,0 +1,51 @@
+{
+    "name": "0902login",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "geta",
+        "pow",
+        "date"
+    ],
+    "author": {
+        "name": "lz"
+    },
+    "license": "ISC",
+    "_id": "0902login@1.0.0",
+    "_nodeVersion": "12.13.1",
+    "_npmVersion": "6.12.1",
+    "dist": {
+        "integrity": "sha512-8i1w/rFcc4e0FVs/PsMsOTpm7284nBNtqcyYT6bs7MLgD+x1N7xe6rPN/PP5zcTXHqHvYd7ViPLeheyr7RRSzg==",
+        "shasum": "a7599460e85dc28d4ecefc988a45063d61f82422",
+        "tarball": "https://registry.npmjs.org/0902login/-/0902login-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 594,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBH/eQKd6wnQBGDA7td1pYuARMQWfFzNJdqZtkZN6QJRAiB3l7B7zQG5mXwdK3c5SKLDJqwWPAqAv/izN1qJZfsQ8A=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjEaJ2ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmopqw/+NqJ1TTWakXUWaoWFdw1r98utGfknnf1UWEGWZHKCA2vYo4nU\r\ncDPaD1TblkMhaNG3I5ewX68FO4TYM3LcwBEiDucDX9JmWk91TtiVeo3pjr3o\r\nj3E1jj8bpFTX/dLW6bZVsvBCW9F3Gr5+JEi5ukZ3bIKctrWDWgJpdA1ZbV9y\r\nezuBHuf7yu2xHfgFJjFARi37lSfUa8heL3maN0HsrGXp8HU+IrLoyYS8VcBD\r\n8lXSgJrcYtBw+QDHfAHEuquortXIV+BMno1coqovWRQX7Lt+ykwRZ5F1/Y5v\r\n5GTvzDy+CJhv6CgG/I1INm5E/xEjCcxf1ZxflH1/l2G0iUxef0nzcCMJ7eCh\r\nLFL1c3q6ZHYhuYoP6Jdef/AcN08uO2qzY1rDWIBfzwXQywl6TzpGvhavgS+D\r\nCK+UN89MwVvbwJzprvvvCHEBRFmhPSyKrbn69hRIhEHtJVSfqQvRhwwyQSa0\r\nFjCH/o9eIr1ReKpH9RwNQUvA8q8X76eaWSTqPV2Jh4mPPzbsm/vbrWjOtLuh\r\nNYCePbxfEGRTXZx0dmVJ6p2ADUrHE5gYDXYb7cs2WKHB/IUPqdD0r0XM+mRV\r\noIl31hnakGu3Du47CxO2mCSCddTII6hZ1Y3cjF/Aa6NPBTbz7ITjmJJQ4a8x\r\nf9ewXBR7C8zgN4z2qctDkXAsmakCTgZXtkE=\r\n=aBdq\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "fnfppp",
+        "email": "3135280593@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "fnfppp",
+            "email": "3135280593@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0902login_1.0.0_1662100086055_0.6447340791862466"
+    },
+    "_hasShrinkwrap": false
+}

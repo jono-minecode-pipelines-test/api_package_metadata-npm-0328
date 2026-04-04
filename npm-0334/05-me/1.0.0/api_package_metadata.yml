@@ -1,0 +1,48 @@
+{
+    "name": "05-me",
+    "version": "1.0.0",
+    "description": "",
+    "main": "xiao.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "05-me@1.0.0",
+    "_nodeVersion": "14.15.2",
+    "_npmVersion": "6.14.9",
+    "dist": {
+        "integrity": "sha512-80QhHt+NxvAYB5iD+HqjnKDlUPkwk7dFwIcI/kCCMBTo9zI4fJEYnKoXiv2sxkzdKwmKGT1bVECIwABRHptKvA==",
+        "shasum": "7f307239fe86a71718db2704ae58a77accfd0f6f",
+        "tarball": "https://registry.npmjs.org/05-me/-/05-me-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 401,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgMxNXCRA9TVsSAnZWagAA9PkQAJOwWiKevItPO6F7lRB9\nvco+9xjrgosxyjcg8swE6LOoqtToOq+8DtE7M6iQ2ywbWpo3s+OGORVWvsK2\nF7clY4qFaQgoeOOpUDV7HmhcVLMZRVjUGWzYZbISdM+5G0Ty6Q/aE95uRH2n\nepoMITexDnwQt55c2mPszJ6jcX0FbyOnQNjF1mPRwcYdjEBcN6IcbP9lBcSU\n0KMBPEx0CuMjhNuuvV2iuJZEkmLdHvNE4gDl/j7RBdkREhFolCK9jxkxaKsR\nxAnRZlE5wfMlFDj+be9rUaRcYblYn1is0YUSD0lhEKlB794tnffmDDO3sz/n\nR61MwPQYX3Y5I06+eF3lF5NY89/+1wrqed9SzCYzRJdHsBurrXOJ0nDN/QNO\nXoy8lTzbwjvc4b/gCHoo/ek7M491Ky8R9SMJqJDJDmt3XTNaI4LinvTf72Ho\nihNKFG48hQsj/yMFM7cGQ6zR8XKEjc3KJlohqD8hVtTKbLsrwpGAhANdbmqX\nTqIm8FqePLEChIgJa/vC9CKXPlsGxiynx5s7OgLfWe+gzfNiqstwQb2wxhK3\naKBHm813pHSapxT1Ptzetc7Bsv6fXFldASFAVSeWMsXZhVyB7H5/lCD+xdy/\nqvu7HtvrrzIiIzN1R9GYvQgwUOEqfNVURrMVZ+sM5MvbV8MC76Mb+MybeSml\nr38N\r\n=3Aog\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDff6CcuomXLTx0Ebbx2/YyNRfem+ma8DYZ/oxLfAYrSgIgQ4HSYWwbr38bKmoJsF1mtxvvnPy/ZZ3PYKseKWh/jNw="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "shadow-z",
+        "email": "2510069004@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "shadow-z",
+            "email": "2510069004@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/05-me_1.0.0_1613960023145_0.9392292406705958"
+    },
+    "_hasShrinkwrap": false
+}

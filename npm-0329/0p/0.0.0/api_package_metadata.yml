@@ -1,0 +1,39 @@
+{
+    "name": "0p",
+    "version": "0.0.0",
+    "main": "index.css",
+    "license": "UNLICENSED",
+    "_id": "0p@0.0.0",
+    "_npmVersion": "6.5.0",
+    "_nodeVersion": "10.14.2",
+    "_npmUser": {
+        "name": "yahtnif",
+        "email": "yahtnif@gmail.com"
+    },
+    "dist": {
+        "integrity": "sha512-sTwfMfr5ZuPor4z88zhqvZ+HCvPigpwvM2LKoWQS8q762zJ2C57hYGNsYkrZwDtoRI303cMQoegyHxpvjGQGGg==",
+        "shasum": "57c85080505c79618195b95375121eed961d3a79",
+        "tarball": "https://registry.npmjs.org/0p/-/0p-0.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 178,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJcGL8sCRA9TVsSAnZWagAAZyMP/AsMuOGLzoasnDLEVm5i\nSRVDZ8zfZNjz5cQKakBhWDYunoD2zQ71WLIcw0QQGcGoaWv+b4Aj2J0o8PG5\nal0CQcPJxmxvG/bQRN7ctBQOws9mH6f4QAEG24lt9HMmNkFGR+EzA7iEQG/l\nzuOt+CU9HJuVqvIoab5oVXQPfFYslYz9kX30NASDjemRto6F6eJIxbh8/Kkx\nj6gQZe2ESQRV09Lc2WjodQY3iYwe0Kv2wcywYvWksWEvFIAL92qFMiazKgGY\nEzlSqvzOFE3W8nPFHGSJ+5tbW6MSb/jov4hG3GrHH52IpgLOYxdIHmMw4eXV\nGu/VZpRM/Ve+EV2KlV+davV2LzzuASCOBYjbUkOw/k9pnz34cXpjn33dpfsA\nlViMLzsIew9WbIORcf6jFTJ7IFOu/BLv8BwAji6+J/1sUkzKpPEDcHAJ7emw\nti+yEpQlIxLL/a9Irw5B/74GpA2/2r9bNy4Us2vAEn0kkYUc3rLqm1mAHQGK\niODroLSsuShHefcdHyNVQYu+ljqCIVNZITlwipB6g4psOJtFwFy09RGz+m3J\nVRWn31/mMj+oAzShO0BiJc4UO4X6vbUm4znuJEvGiiiZYyovAdU1iazA+JGE\nXyAONCnBTxy+QNeL5IfdBTy8/dILZ2cEP7VGOW88QagU4JcZ3acIy5+GgInj\nNC+v\r\n=2jzp\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCICBp8wfZGvtPEi9ns7x4sWrq3mP5yl0+jrVQuw1UE2HEAiEA7tun6a9Um9iO4Ru4HpSNWt7C2vYWupeVNugOHzkL/RI="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "yahtnif",
+            "email": "yahtnif@gmail.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0p_0.0.0_1545125675586_0.2733535441652939"
+    },
+    "_hasShrinkwrap": false
+}

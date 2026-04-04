@@ -1,0 +1,45 @@
+{
+    "name": "0j5dai",
+    "version": "3.3.5",
+    "description": "0j5dai",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "kennethmoore68nw"
+    },
+    "license": "ISC",
+    "_id": "0j5dai@3.3.5",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-b0lRGsTKRDcI+OSOHA0svqR/fhIa0gpqzt2p0Wya9+KvmIue2crsJHMDw6jatF7dSZTlPERtq+GWVMDqfYdZLQ==",
+        "shasum": "801fd26309a71fb0fe5050d6094b7b36316103ea",
+        "tarball": "https://registry.npmjs.org/0j5dai/-/0j5dai-3.3.5.tgz",
+        "fileCount": 2,
+        "unpackedSize": 748,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDqwsWtClIh5bMn+JNK6VlGA2Qn52Jo1e9UjIPY35UhKgIhAICZthPQplTG1r2q53g1ByNQ5PHE+uMp4pVKg3d6pc64"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kennethmoore68nw",
+        "email": "kennethmoore68nw@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kennethmoore68nw",
+            "email": "kennethmoore68nw@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0j5dai_3.3.5_1683488381254_0.7632458186858708"
+    },
+    "_hasShrinkwrap": false
+}
