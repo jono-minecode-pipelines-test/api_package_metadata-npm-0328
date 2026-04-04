@@ -1,0 +1,57 @@
+{
+    "name": "00_calculator_project",
+    "version": "1.0.3",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "00_calculator_project": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "chalk-animation": "^2.0.3",
+        "g": "^2.0.1",
+        "inquirer": "^9.2.13"
+    },
+    "devDependencies": {
+        "@types/chalk-animation": "^1.6.3",
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "00_calculator_project@1.0.3",
+    "_nodeVersion": "20.9.0",
+    "_npmVersion": "10.1.0",
+    "dist": {
+        "integrity": "sha512-YuRKMsiIwKvNAZIMVdN21URymobx/HuJ8iINczS9pJH/ypsSu7pkHZtVjHV/oCPAPjJCvcexGPnz1SdKz04KIQ==",
+        "shasum": "97772a0aa3531bde01e3f2661c4e6a5122c2a468",
+        "tarball": "https://registry.npmjs.org/00_calculator_project/-/00_calculator_project-1.0.3.tgz",
+        "fileCount": 4,
+        "unpackedSize": 19176,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBc1eFCYguVeR/CntycF6UB4mA3wMYeLvtigaGS9/aqLAiAhTvdGpkR31E8oQod1kp8eAT0FgT+inDi1vDrehRoB5Q=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "iqrazainab",
+        "email": "iqra.learning23@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "iqrazainab",
+            "email": "iqra.learning23@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/00_calculator_project_1.0.3_1706711704449_0.8169124917636361"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,43 @@
+{
+    "name": "0182ff59",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "0182ff59@1.0.0",
+    "_nodeVersion": "18.20.4",
+    "_npmVersion": "9.2.0",
+    "dist": {
+        "integrity": "sha512-9lzF7JkYVqM4iQfHBoFRnNukYJtPqikNuR7ad3mpyGP4ZaDR5PYCUwZfdn0M0WI1smIw656f8Q893MK7g4EA/w==",
+        "shasum": "161038854c277eb663348c1725767808a44fdd72",
+        "tarball": "https://registry.npmjs.org/0182ff59/-/0182ff59-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 313,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEYCIQCdcEFUdV9gQ8djg+KyUpkCTj96bmbAe6nCaKzboHP+hgIhAJf8XaN7LI//tNh9gwRuIooZHp0SlE/V6f2vdcJEsh+z"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "opposite94",
+        "email": "sapphireruby139@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "opposite94",
+            "email": "sapphireruby139@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/0182ff59_1.0.0_1764506867674_0.16542875694504966"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,50 @@
+{
+    "name": "0-",
+    "version": "0.0.1",
+    "main": "./lib/index.js",
+    "description": "",
+    "keywords": [],
+    "homepage": "https://github.com//0-",
+    "license": "MIT",
+    "devDependencies": {
+        "tap": "^6.3.2"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com//0-.git"
+    },
+    "author": "",
+    "scripts": {
+        "test": "node ./test"
+    },
+    "_id": "0-@0.0.1",
+    "_shasum": "4ce90bac2bb3a741fdfb2d741a67d87ef69ef658",
+    "_from": ".",
+    "_npmVersion": "3.10.10",
+    "_nodeVersion": "7.3.0",
+    "_npmUser": {
+        "name": "teniryte",
+        "email": "teniryte@gmail.com"
+    },
+    "dist": {
+        "shasum": "4ce90bac2bb3a741fdfb2d741a67d87ef69ef658",
+        "tarball": "https://registry.npmjs.org/0-/-/0--0.0.1.tgz",
+        "integrity": "sha512-+ay2GD3nr8eLVp2X7tQMpUx9LmhAN8HxoBRLV+zrDyyNeVoYaK3cZtAJ9Y1bX8tb0UzJbAyV6H1fGMN+86wzRw==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCnRHc6lLLCRlSNKCderqIUarwkFZ/QIyIgiNFjFa8w1wIgAsgsvt01DIOFrA6W61ljIWpr8XPIl8St6x300rqL3F8="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "teniryte",
+            "email": "teniryte@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-18-east.internal.npmjs.com",
+        "tmp": "tmp/0--0.0.1.tgz_1488801427275_0.8957515116780996"
+    }
+}
