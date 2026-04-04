@@ -1,0 +1,45 @@
+{
+    "name": "10.19zy",
+    "version": "1.1.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "10.19zy@1.1.0",
+    "_nodeVersion": "14.17.6",
+    "_npmVersion": "6.14.15",
+    "dist": {
+        "integrity": "sha512-uSKrWaTGXhShl5T32qs7b6/L7jZNBxdxK1vMeHqGLj/rfrWZFCLwPf0ItKGiD19rnOqC6/yanj56QAlPEteJWg==",
+        "shasum": "015fbe2e801c0f43f3fdba4152a8964abbb2ceb1",
+        "tarball": "https://registry.npmjs.org/10.19zy/-/10.19zy-1.1.0.tgz",
+        "fileCount": 7,
+        "unpackedSize": 2884,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhueN7CRA9TVsSAnZWagAA65wP/37z6z5JKOoj9yAjvrQq\n1xv+HX++Vn7lSL6Zr1aVLr2FOQgQM8F2cAtrxnnkQ7AeKtssUVqd0Csax+LE\nPhry1LXX2IDyrP+h7CJxHdZrohRK7F55H+vjn02+efkF9RnF32m/oyq4PC1A\nG6FsV2y+m46BJNNs6ezjX2bMlRsifW4DRG/MKOMF6M9j6zzEw3YPwMUoKteh\nnW6QrOn4mw7gSWET6r4+V22K0Y+iV0UpQILdFYRXm86RjMPcCjYiswnsSytl\njbQK+F+2EP9Awxc3QI1SQVENri7YWTAzrvb5aDS3Ys2PStNeaogl0eFDmysk\nlDLzS0lm80LCfzdy8iEZtJ7hIltEmC6yGaDowlK8Z1E1ZRGu/d7aUjjuITFU\nZzChU6xdUIjWB3PlwKV4vPTUW4COwZEUEDM3zh9e0a9Hj1jhYA6KagB3BfEj\nsSlFDooIrXnU5DukgJkk4pnmyE5KmVSfPf4yJZ1yfwohQDVdpj5h6hWWXYc5\nWxaJs28ByOOp1pyQmR8knEHVZeNkqBZDu8w4n5dvMSsyEfz+liSuibTYwbPs\nJx2rc4oCOpMyfCosBO9zp3T1A3hLA6S5l0u+guwCh4tCQd+6i5KP/Q+iVg3e\nsq4nmQ47P3UrHBrGpjJt14Lr3OSY3l8MfCIV9dSXNpuA9QPq1m5G4xzEzVtF\ns0sD\r\n=Bdao\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFsFSzR9cf/If6O+kf9T4N3Mx/8wFKn+Sb9i6e/JOi4FAiBK+0w3LettmTfAMAkeBm3ACcVstk4S6zVPshzNIUF6qQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "liyifengfeng",
+        "email": "2414048536@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "liyifengfeng",
+            "email": "2414048536@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10.19zy_1.1.0_1634649701905_0.6524003488752363"
+    },
+    "_hasShrinkwrap": false
+}
