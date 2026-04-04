@@ -1,0 +1,46 @@
+{
+    "name": "1khbet-dogovornye-matchi-xlreut4os",
+    "version": "1.0.0",
+    "description": "1khbet-dogovornye-matchi-xlreut4os",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1khbet-dogovornye-matchi-xlreut4os@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-r4tsLnnET3PPh2pqWkNSfBszn4cEQrusS0rCdXb/WJCLbLLzd0Up+H1XEb8ZewRGZK1IWzSc4VMjo3nCgaVsxw==",
+        "shasum": "161ee72af426b501bf7c05be3b50e55580173324",
+        "tarball": "https://registry.npmjs.org/1khbet-dogovornye-matchi-xlreut4os/-/1khbet-dogovornye-matchi-xlreut4os-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 6953,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFWl8UKtiNvJ6eCXawdX/u8mTbgFxyolBzE/yoqpGakKAiA3+fKPzW9c6J5D2wIZxoWJ0H04CiAXxUMHUQ0IGBSAzQ=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxH0ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpRBxAAne31oHHA2Cmq8FdC3SdZdnGoj9HgGzkayS+Flur/sA8MrF4f\r\nHCZeIdTduiF78pEU/9+1xTm2CClqeajVe5igYdHUZZKiBDckQBg1UdFt3FCo\r\nemVVy+r5l7VtX5C+pakH0NjAmav/Q0grjnI/4G80+HQ/5xQfxDMrCLMmYZ12\r\nqIXfgCpeLjHw7gB5YPL5o1ZnudzMvAevXxHYsmICu+iPF1G/fp8BKTapRqJ0\r\n4pfs4FAfDZDJmyUhX2rqmRCDMMuSpOd5mToKaUSPK2wfeQ4zQxGdPrk2fn2J\r\n+qYU67tJhaXLDvl+E/dLVlcepHmW54P+/2IPJXbbwTA3NDRQ6yoVkkArDQ2X\r\n5JjbMjFy/OhWQwfLpGAj1+ysx3mzwPJoDMxFAQQX0SfIcs4ptJdRl/JLLkVu\r\nDYsk33/wd67M/dvIDdAtpKgz7b6B1nx4tAaCpT+9FKB/wHHxi6kcwex+1fws\r\nfwMhsK6P9c3vB4RICUminjEKh+V8t0HU13N7yrIsHUW3naRsNbavH+DLjrC5\r\nUoz4JqxtvnC90U/vqf+/mZwr867ehZyRBBFN51Dx94JRgysGiMZgr9klzPwr\r\nVz8Rpr0DwwFin2eT9UJ8andt437M2xlQixzTfFL+1JR7Cfc9yRXq5C6TZ2zr\r\nDvn2vejJQdggfXRo8bOYO3RFVDqKw/+2FV8=\r\n=Qybs\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "nxfpvluopctr",
+        "email": "nxfpvluopctr@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "nxfpvluopctr",
+            "email": "nxfpvluopctr@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1khbet-dogovornye-matchi-xlreut4os_1.0.0_1682117108549_0.6490865212702468"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,67 @@
+{
+    "name": "1688-api",
+    "version": "1.1.8",
+    "description": "An SDK for accessing 1688's API",
+    "main": "main.ts",
+    "types": "types.d.ts",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/KevinKWZheng/1688-API.git"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "lint": "npx eslint src/** ./main.ts --fix"
+    },
+    "type": "module",
+    "author": {
+        "name": "thrawnk"
+    },
+    "license": "MIT",
+    "devDependencies": {
+        "@typescript-eslint/eslint-plugin": "^6.18.1",
+        "@typescript-eslint/parser": "^6.18.1",
+        "eslint": "^8.56.0",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.3.3"
+    },
+    "dependencies": {
+        "node-fetch": "^3.3.2"
+    },
+    "_id": "1688-api@1.1.8",
+    "gitHead": "96e168c6cee42b7bcda77b8c551cdcae2c7e903d",
+    "bugs": {
+        "url": "https://github.com/KevinKWZheng/1688-API/issues"
+    },
+    "homepage": "https://github.com/KevinKWZheng/1688-API#readme",
+    "_nodeVersion": "21.4.0",
+    "_npmVersion": "10.2.5",
+    "dist": {
+        "integrity": "sha512-neWIPTXiFz+QozgE6/7jAWpxN8wR9ClpxcfNDXGX35v7qssrpW/WnoIIxh6Y13K96Ho7KjrPhP3V/G7VAqCuWQ==",
+        "shasum": "560222de734308aeabe72f0503d2536bff1c714d",
+        "tarball": "https://registry.npmjs.org/1688-api/-/1688-api-1.1.8.tgz",
+        "fileCount": 11,
+        "unpackedSize": 34568,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCBg9q6N/a1jyFf7yK0PERGql257LTcQ6RG1Cb5KkApPwIhAKANrXt7u1Ga2kagqgGLk3LWQuhH22vx0oqEJXGHmnLe"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "thrawnk",
+        "email": "kevinkwzheng@outlook.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "thrawnk",
+            "email": "kevinkwzheng@outlook.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1688-api_1.1.8_1704841845341_0.3421734457139278"
+    },
+    "_hasShrinkwrap": false
+}

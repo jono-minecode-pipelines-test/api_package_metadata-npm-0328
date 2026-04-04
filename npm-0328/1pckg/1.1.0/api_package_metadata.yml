@@ -1,0 +1,45 @@
+{
+    "name": "1pckg",
+    "version": "1.1.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1pckg@1.1.0",
+    "_nodeVersion": "12.13.1",
+    "_npmVersion": "6.12.1",
+    "dist": {
+        "integrity": "sha512-/u+o3cpie3t0fD0B8S9EI0iFUZG6pHJSIVzcJ1fulTjXTs7O9rwyBe84LOKbOP7MLs6ylMMCkoJGBFGywGCZKw==",
+        "shasum": "a2ee7bc1eb56bb3a330ec7cce31442a81ca9eeae",
+        "tarball": "https://registry.npmjs.org/1pckg/-/1pckg-1.1.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 286,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJeVPSdCRA9TVsSAnZWagAAUU8P/1siVfRDl3/nWkI3P9sN\nztaKzb0mChvf/JcULeREDv7rFjxU2j73DtMRK6T+Z0/7dTZ6zqjEbBObNcux\nYKd//y4WULJZtXknToTddsZYngaKUo+W+Ggm884UCcjrakVuMrSYJI6aQ/p5\n32mvcKOO3prDkTQ/B5IjWFE6+ClOTq5mTeUyLyqOZU7fKqe1xo0wMl6amPRL\nxYhBgCvVqnCtkmS0gk7kdIJetKhFECpHMeXgAmG6KsCtWu4xGbplRfN43WAo\nXSWrAqoavHSecp/rzOA9s9whz2g6G7xLNc3X7ycvUH66PylFXVG3ZfNHQC77\ncHs49bqVJJaBrdB3DZxnZ4oCJacE/UicvfdkwMauj4HV4ghNj9GlJNCQzfOx\nsQyLVD05Tvmp5UGBUBMK+qU3MC9gmhYaR9DEUvCQp19hCMlIXBH+nMRruKW1\n0+0MVCv72JaouA6Wm+dn4DiEBJHbGDpax39j/iXAZ2dD6NMgdtVBbewCBF8K\nEw+gdoxaYbJiyTGci0cQ6dV6xOvBcYMxGbtMRRznBNs+LewYMlJ0RGvSzi0L\nFeK7fcOuVoJgV7DGnCwbmeVMAHF+7++S1QLe9I2FCl85qChKO4fOjg/fRjb8\n5YnH3JBkokP6DXCMory6n7lEm9fTVIN+9wlT3rtBGAx1z1QcS6sWcz9Uei6U\nL85z\r\n=kR3F\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIB5SsQqKjFtC9gejoBMgJTglrEo37UOs/ES5wqKn27pPAiAUHOpuez1XI3ihGnAi3eXr5eBfyinWP0+rBTNzuHA8qQ=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "khalilahmad",
+            "email": "kkhalilahmad@live.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "khalilahmad",
+        "email": "kkhalilahmad@live.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1pckg_1.1.0_1582625949531_0.015079260337164335"
+    },
+    "_hasShrinkwrap": false
+}

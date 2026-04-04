@@ -1,0 +1,61 @@
+{
+    "name": "1eurofilter",
+    "version": "1.2.0",
+    "keywords": [
+        "1 euro filter",
+        "1\u20ac filter",
+        "filtering",
+        "noise"
+    ],
+    "author": {
+        "name": "G\u00e9ry Casiez and Alix Goguey"
+    },
+    "license": "BSD-3-Clause",
+    "_id": "1eurofilter@1.2.0",
+    "maintainers": [
+        {
+            "name": "casiez",
+            "email": "gery.casiez@gmail.com"
+        }
+    ],
+    "homepage": "https://github.com/casiez/OneEuroFilter#readme",
+    "bugs": {
+        "url": "https://github.com/casiez/OneEuroFilter/issues"
+    },
+    "dist": {
+        "shasum": "f8cd8e92478f0f0e25d990b6c5a2c0f43ac618eb",
+        "tarball": "https://registry.npmjs.org/1eurofilter/-/1eurofilter-1.2.0.tgz",
+        "fileCount": 8,
+        "integrity": "sha512-DGOPfEaG+XyzSMuasvTyi4aOSPovI8bhTfCC4lav9kxTN16K5joSjlYO5QUYWwdWiPT9wk5LEbAtjO6MagDOkA==",
+        "signatures": [
+            {
+                "sig": "MEUCIQC/wBO6zC567+ymvT5dnfY77PPvK7tvwn1BXuvDM7MPRQIgDq4xTB4hK2l/r1gUYO/jXlXsdQUGZScO32TOQzrohZ0=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 34437
+    },
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "gitHead": "465596204c4957e688e2ca130eeaa346b479bbb8",
+    "_npmUser": {
+        "name": "casiez",
+        "email": "gery.casiez@gmail.com"
+    },
+    "repository": {
+        "url": "git+https://github.com/casiez/OneEuroFilter.git",
+        "type": "git"
+    },
+    "_npmVersion": "9.8.1",
+    "description": "Algorithm to filter noisy signals for high precision and responsiveness.",
+    "directories": {},
+    "_nodeVersion": "20.6.0",
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "@types/node": "^20.7.0"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1eurofilter_1.2.0_1696755288894_0.6627840260285425",
+        "host": "s3://npm-registry-packages"
+    }
+}

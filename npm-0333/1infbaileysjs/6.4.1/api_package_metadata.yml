@@ -1,0 +1,132 @@
+{
+    "name": "1infbaileysjs",
+    "version": "6.4.1",
+    "description": "Bailey's Fixed By Ari_Senpai",
+    "main": "lib/index.js",
+    "types": "lib/index.d.ts",
+    "keywords": [
+        "whatsapp",
+        "js-whatsapp",
+        "whatsapp-api",
+        "whatsapp-web",
+        "whatsapp",
+        "whatsapp-chat",
+        "whatsapp-group",
+        "automation",
+        "multi-device",
+        "Ari_Senpai",
+        "teaminfinity",
+        "Baileys"
+    ],
+    "scripts": {
+        "test": "jest",
+        "prepare": "tsc",
+        "build:all": "tsc && typedoc",
+        "build:docs": "typedoc",
+        "build:tsc": "tsc",
+        "example": "node --inspect -r ts-node/register Example/example.ts",
+        "gen:protobuf": "sh WAProto/GenerateStatics.sh",
+        "lint": "eslint . --ext .js,.ts,.jsx,.tsx",
+        "lint:fix": "eslint . --fix --ext .js,.ts,.jsx,.tsx"
+    },
+    "author": {
+        "name": "QueenAnya"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/queenanya/baileys.git"
+    },
+    "dependencies": {
+        "@hapi/boom": "^9.1.3",
+        "axios": "^1.3.3",
+        "futoin-hkdf": "^1.5.1",
+        "libsignal": "git+https://github.com/amiruldev20/signal.git",
+        "music-metadata": "^7.12.3",
+        "node-cache": "^5.1.2",
+        "pino": "^7.0.0",
+        "protobufjs": "^6.11.3",
+        "qrcode-terminal": "latest",
+        "ws": "^8.0.0"
+    },
+    "peerDependencies": {
+        "@adiwajshing/keyed-db": "^0.2.4",
+        "jimp": "^0.16.1",
+        "link-preview-js": "^3.0.0",
+        "qrcode-terminal": "^0.12.0",
+        "sharp": "^0.30.5"
+    },
+    "peerDependenciesMeta": {
+        "@adiwajshing/keyed-db": {
+            "optional": true
+        },
+        "jimp": {
+            "optional": true
+        },
+        "qrcode-terminal": {
+            "optional": true
+        },
+        "sharp": {
+            "optional": true
+        },
+        "link-preview-js": {
+            "optional": true
+        }
+    },
+    "devDependencies": {
+        "@adiwajshing/eslint-config": "git+https://github.com/adiwajshing/eslint-config.git",
+        "@adiwajshing/keyed-db": "^0.2.4",
+        "@types/got": "^9.6.11",
+        "@types/jest": "^27.5.1",
+        "@types/node": "^16.0.0",
+        "@types/sharp": "^0.29.4",
+        "@types/ws": "^8.0.0",
+        "eslint": "^8.0.0",
+        "jest": "^27.0.6",
+        "jimp": "^0.16.1",
+        "link-preview-js": "^3.0.0",
+        "qrcode-terminal": "^0.12.0",
+        "sharp": "^0.30.5",
+        "ts-jest": "^27.0.3",
+        "ts-node": "^10.8.1",
+        "typedoc": "^0.22.0",
+        "typescript": "^4.0.0"
+    },
+    "bugs": {
+        "url": "https://github.com/amiruldev20/baileys/issues"
+    },
+    "private": false,
+    "homepage": "https://github.com/queenanya/baileys#readme",
+    "_id": "1infbaileysjs@6.4.1",
+    "_nodeVersion": "16.18.1",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-lYVt5h0GolH+jnqIWpq+Fd24BS1R/d+3ZIkZuo+p40HIQZNIO7imwHkLVAoj6OW1IiZw6zEks0x/KsvLMq7AnQ==",
+        "shasum": "0b3c58808a14d9d9efe48155d87c5c2d7c64b487",
+        "tarball": "https://registry.npmjs.org/1infbaileysjs/-/1infbaileysjs-6.4.1.tgz",
+        "fileCount": 156,
+        "unpackedSize": 8718070,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDp9eEEKLGY2lKxOLhI8ZI2wZfnbVKlxEYowAiXYhi6LQIhAJbO5ucSXBNyQURDvYAB9nwfnVvHBDWPW9IwDpnmy0PV"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "undertaker001k2",
+        "email": "asharitra20@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "undertaker001k2",
+            "email": "asharitra20@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1infbaileysjs_6.4.1_1689614389865_0.3215875294803072"
+    },
+    "_hasShrinkwrap": false
+}

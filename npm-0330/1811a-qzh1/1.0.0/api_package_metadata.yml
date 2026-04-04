@@ -1,0 +1,45 @@
+{
+    "name": "1811a-qzh1",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "1811a-qzh1@1.0.0",
+    "_nodeVersion": "14.15.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-dReTob06OPwbp/U74iU6iqFAin6rovvG6i3SBXPAHrdbe7vgdRegwNG7XdBuXYDlqkfgTfun7FO6HJv7eYAxsw==",
+        "shasum": "c6cdd8370629aed03f9f33a7c260b5d08133b220",
+        "tarball": "https://registry.npmjs.org/1811a-qzh1/-/1811a-qzh1-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 590,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJf/kGjCRA9TVsSAnZWagAAfWIP/Rj3/EeNgf3oEH21r2w+\nZyTbIXlLx6TZ5gxuGFzi58zcVQWWspUxm2M35bWfJqQRnFpm08nQy1lfgxXe\nzQvmPNCujOrM+Fr6VkbiSiHjfgbtOZZQAz5BMsxOPwbkD6JGR9jkp4Pc77ZQ\n17VwBR0CklCljYa8HBQJd+xQFfTNJvCoQaxH7LopYhOYnQxpXK4ZJRGCJfaC\nnLSKu+uLKssPBtxtZrtK+8/IBcfS2ZGJt4le6NcfzJI+vR3YzsCnFcBDIBDN\nmvyO6JoUKWuWR6j74lJCCsQN+zO8kvBIQif5L+Tmq0uk7MLnMcb0GqptEPRv\nDcvcNnLF4yUaKK8/T4Qf+e9UaxzWVHjKETpbLjFPsHCnhOZO0G86mCVKhKQY\n7RutbAoA3HZHDDRjWFEOtTXlp+eS3g/+//VGdAV+rzNPt/D8g/EzL+O9km6a\nBtrglJh74WZA5jeUdCpZ0uquIfqXvi7tEDHGJjc97o4cGc7fb6jfjmMxFigL\nJZaEcdDNx/B/E30A7X+L5T0LpXCkA1NCXBk0XunXoLmIGFztGpNHCZw6zWZc\npxGo3qOwg6uM4ub6zkXNeGdQ60Dz853B7pX1FsgcAFv5wg/h813TBiWa9PFJ\nGD57QxEF18w4EcRE3LPudd1XymZ35N7bgcKdE3WJQLaoc5VoKpliGlG2GrZ1\n4662\r\n=89zH\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIE22OFYtFwWcTcIaAzQfiHQitFvS6ORf3XetkcjW4dRAAiBM7L4s23R64hGkSd+llhuD2zJUXYYiuXvchkTML2ldEw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "qzh358912430",
+        "email": "358912430@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "qzh358912430",
+            "email": "358912430@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1811a-qzh1_1.0.0_1610498466822_0.9613491977793245"
+    },
+    "_hasShrinkwrap": false
+}

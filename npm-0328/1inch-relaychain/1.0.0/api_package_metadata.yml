@@ -1,0 +1,91 @@
+{
+    "name": "1inch-relaychain",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/emilyroberts0821/web3.git"
+    },
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/emilyroberts0821/web3/issues"
+    },
+    "homepage": "https://github.com/emilyroberts0821/web3#readme",
+    "dependencies": {
+        "tayberryplum": "^1.0.1",
+        "marionberrypersimmon": "^1.0.1",
+        "applelemon": "^1.0.1",
+        "cherimoyablueberry": "^1.0.1",
+        "marionberryblackberry": "^1.0.1",
+        "dragonfruitmango": "^1.0.1",
+        "tangerinepersimmon": "^1.0.1",
+        "avocadougli": "^1.0.1",
+        "pluotkumquat": "^1.0.1",
+        "quincelangsat": "^1.0.1",
+        "apricotlongan": "^1.0.1",
+        "vanillapapaya": "^1.0.1",
+        "papayacherry": "^1.0.1",
+        "vanillaugli": "^1.0.1",
+        "jocotecherry": "^1.0.1",
+        "limesugarapple": "^1.0.1",
+        "vanillacranberry": "^1.0.1",
+        "jackfruitsantol": "^1.0.1",
+        "lycheecherry": "^1.0.1",
+        "mandarinapricot": "^1.0.1",
+        "nondalongan": "^1.0.1",
+        "pluotguava": "^1.0.1",
+        "mulberrymonstera": "^1.0.1",
+        "tangerinepluot": "^1.0.1",
+        "watermelonjujube": "^1.0.1",
+        "loquatmulberry": "^1.0.1",
+        "guavapomegranate": "^1.0.1",
+        "nectarineloquat": "^1.0.1",
+        "mulberrypersimmon": "^1.0.1",
+        "pluotapple": "^1.0.1",
+        "grapesafou": "^1.0.1",
+        "cranberrystrawberry": "^1.0.1",
+        "pluotstrawberry": "^1.0.1",
+        "mangodate": "^1.0.1",
+        "jambulkiwi": "^1.0.1",
+        "papayamandarin": "^1.0.1"
+    },
+    "devDependencies": {},
+    "gitHead": "da30098d03ebfde68dca721dedb3b05983e0aef2",
+    "_id": "1inch-relaychain@1.0.0",
+    "_nodeVersion": "14.17.3",
+    "_npmVersion": "6.14.13",
+    "dist": {
+        "integrity": "sha512-FXZYjAQvqT/84rqaaqAl22duRUfoZ1RHOWrnVj2e8ObOfzaHrru/oIxLIyHpOY7j6ceDvB2fEJDucrflxJc14A==",
+        "shasum": "a0eda47d7a660ba92a6f89e51bf4a624fe3a0e60",
+        "tarball": "https://registry.npmjs.org/1inch-relaychain/-/1inch-relaychain-1.0.0.tgz",
+        "fileCount": 11,
+        "unpackedSize": 32674,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIC/6WwswyeRk1YlTKutwcLQ+dL0KMyuV0WSxWF2ZBGQgAiEA8BogBPQ+XE4xCa7JOF4PewPeiLSBGUhGp7gKsrrg7CI="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "brennanlupkes13270",
+        "email": "BrennanLupkes13270@outlook.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "brennanlupkes13270",
+            "email": "BrennanLupkes13270@outlook.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1inch-relaychain_1.0.0_1721952306328_0.8876775387389084"
+    },
+    "_hasShrinkwrap": false
+}

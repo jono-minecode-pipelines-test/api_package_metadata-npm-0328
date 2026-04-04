@@ -1,0 +1,47 @@
+{
+    "name": "1infbaileysjs",
+    "version": "4.5.0",
+    "description": "Patched by SphinX",
+    "main": "lib/index.js",
+    "directories": {
+        "lib": "lib"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "types": "./lib/index.d.ts",
+    "gitHead": "f1199083c42c5fda219f59b4260da97df2541e15",
+    "_id": "1infbaileysjs@4.5.0",
+    "_nodeVersion": "20.3.0",
+    "_npmVersion": "9.6.7",
+    "dist": {
+        "integrity": "sha512-sHaFKW2URZE6d9zw5LimBrQ8odEoON/6Nu4BSpNcYig9wj7sGiICkaNFZ1R3SM0kW3aAwybqmqK1MbnHX9pglQ==",
+        "shasum": "35346ef368b81cabfc69b349fdab7f8bd5a1a709",
+        "tarball": "https://registry.npmjs.org/1infbaileysjs/-/1infbaileysjs-4.5.0.tgz",
+        "fileCount": 138,
+        "unpackedSize": 6695377,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCXGFNhczrb1OoyEWboXAVCLUSQfKnMjrxAG4WLTv45LgIgIeSrnYfvEw71AfqHZzGAgIl29mkzsB0QZ2NVf75OGOE="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "undertaker001k2",
+        "email": "asharitra20@gmail.com"
+    },
+    "maintainers": [
+        {
+            "name": "undertaker001k2",
+            "email": "asharitra20@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1infbaileysjs_4.5.0_1690100416189_0.5850347602825186"
+    },
+    "_hasShrinkwrap": false
+}
