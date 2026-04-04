@@ -1,0 +1,57 @@
+{
+    "name": "1to6numberguessing",
+    "version": "1.0.6",
+    "description": "number geussing game",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "1to6numberguessing": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "sumeetkhurramprogrammer"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "1to6numberguessing@1.0.6",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-e8T+DiVzghFq+st8raEkc7wPZYICzyFdlGv0v7b1t0+3WGa5ZfhGpk76jGKMuttKgWKr38ghrm5IoGNqqzP3Ug==",
+        "shasum": "606d42024b708c586e770782363eae0aa7d193f8",
+        "tarball": "https://registry.npmjs.org/1to6numberguessing/-/1to6numberguessing-1.0.6.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13889,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDGlXUVxzVyKHBs6AD6N26WTUjlqAZIjjg8WJw6jkDJAAiAzrNzHZTTwj89OjqPpKa4iF9aj+jsxZbMHBRYiFQ9McA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "sumeetkhurram",
+        "email": "sumeetkhurram@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "sumeetkhurram",
+            "email": "sumeetkhurram@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1to6numberguessing_1.0.6_1711135478948_0.27372359779107636"
+    },
+    "_hasShrinkwrap": false
+}

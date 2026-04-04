@@ -1,0 +1,57 @@
+{
+    "name": "1to6numberguessing",
+    "version": "1.0.4",
+    "description": "A Simple calculator with typescript,node.js and inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "1to6numberguessing": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "sumeetkhurramprogrammer"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "1to6numberguessing@1.0.4",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-kOEUDA0z2H04U+ZYgZBrnLF42npZLVxNy/gTLeY5ChutF6XQVwI4YAmpecYeWeo058mlhUuffc2k8CDO6lqg0g==",
+        "shasum": "64b04bd9bebf663b642df2dcc012ec902c0f074a",
+        "tarball": "https://registry.npmjs.org/1to6numberguessing/-/1to6numberguessing-1.0.4.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13826,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCID2cdvmrqMkCes1PFWfruUNM3is87wPXTWLF8J7DXGjeAiEA4onYBFPZaXsGiysr5fXLy2Xr+zIPlKYSu9cOJEKPk+0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "sumeetkhurram",
+        "email": "sumeetkhurram@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "sumeetkhurram",
+            "email": "sumeetkhurram@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1to6numberguessing_1.0.4_1711134999100_0.3082929710980451"
+    },
+    "_hasShrinkwrap": false
+}
