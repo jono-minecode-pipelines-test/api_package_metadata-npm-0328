@@ -1,0 +1,74 @@
+{
+    "name": "1ron_sourc3_docq",
+    "version": "1.0.2",
+    "main": "index.js",
+    "dependencies": {
+        "acorn": "^8.11.3",
+        "acorn-walk": "^8.3.2",
+        "arg": "^4.1.3",
+        "create-require": "^1.1.1",
+        "debug": "^4.3.4",
+        "diff": "^4.0.2",
+        "js-tokens": "^4.0.0",
+        "loose-envify": "^1.4.0",
+        "make-error": "^1.3.6",
+        "mcp_02": "^1.0.1",
+        "ms": "^2.1.2",
+        "node-addon-api": "^7.0.0",
+        "node-gyp-build": "^4.6.0",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1",
+        "rxjs": "^7.8.1",
+        "scheduler": "^0.23.2",
+        "serialport": "^12.0.0",
+        "ts-node": "^10.9.2",
+        "tslib": "^2.6.3",
+        "typescript": "^5.4.5",
+        "undici-types": "^5.26.5",
+        "v8-compile-cache-lib": "^3.0.1",
+        "yn": "^3.1.1"
+    },
+    "devDependencies": {},
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "mcp_02"
+    ],
+    "author": {
+        "name": "mcp_02"
+    },
+    "license": "ISC",
+    "_id": "1ron_sourc3_docq@1.0.2",
+    "_nodeVersion": "21.6.2",
+    "_npmVersion": "10.8.1",
+    "dist": {
+        "integrity": "sha512-kR4RbFBgs6e6gPbLQck2p1E3w54X877w0VarhDCJNQVL1RwCUd9HynKnvVkgqgI4OOxy+MFMliLJG/d9hYPCNg==",
+        "shasum": "6e07d5ef8e8706cb886a7750559cc8574e3b14c6",
+        "tarball": "https://registry.npmjs.org/1ron_sourc3_docq/-/1ron_sourc3_docq-1.0.2.tgz",
+        "fileCount": 72,
+        "unpackedSize": 345579,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCY5EwYD/+sPFVhbvfEut/XPYAj3tzhvBPkpy/VemjKSQIhAImdIAZXCja+ucVS5ql2y5K4/P2zLUqiaYZ0nwekKzYc"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "anhdopc",
+        "email": "anhdopc@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "anhdopc",
+            "email": "anhdopc@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1ron_sourc3_docq_1.0.2_1718529309546_0.008657492783100684"
+    },
+    "_hasShrinkwrap": false
+}
