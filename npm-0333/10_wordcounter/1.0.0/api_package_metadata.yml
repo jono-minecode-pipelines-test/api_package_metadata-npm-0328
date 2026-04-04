@@ -1,0 +1,58 @@
+{
+    "name": "10_wordcounter",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "10_wordcounter": "index.js"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "Maha khalid"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.19"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "10_wordcounter@1.0.0",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-fsTQqyiM2VeOfEERo+nce7EIwuqmxw8r77ETbPOv62Exv5J3aYLkQitE+K6n9gQTlANMIYiMCL38dddF6P/o0w==",
+        "shasum": "ccd464a99d7c17278787989dea3492c5769d4e3e",
+        "tarball": "https://registry.npmjs.org/10_wordcounter/-/10_wordcounter-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 17912,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCSxLbgtDSVnFZMRY2iDhASNrfYEVdIom+JlV4Fql86eQIgWbxI3NqAvix1rriGUtTuHkdhtntkimY2AIkr6tWUt34="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "mahakhalid",
+        "email": "nadeemmaha59@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "mahakhalid",
+            "email": "nadeemmaha59@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10_wordcounter_1.0.0_1713458928246_0.43767781205544254"
+    },
+    "_hasShrinkwrap": false
+}

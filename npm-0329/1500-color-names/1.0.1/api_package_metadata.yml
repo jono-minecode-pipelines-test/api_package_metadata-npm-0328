@@ -1,0 +1,63 @@
+{
+    "name": "1500-color-names",
+    "version": "1.0.1",
+    "description": "A list of color names and their hex values",
+    "main": "index.js",
+    "scripts": {
+        "test": "node test.js"
+    },
+    "files": [
+        "index.js"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "git+ssh://git@github.com/deepblue129/color-names.git"
+    },
+    "keywords": [
+        "color-names",
+        "color-name",
+        "color",
+        "color-keyword",
+        "keyword"
+    ],
+    "author": {
+        "name": "Michael Petrochuk",
+        "email": "Petrochukm@gmail.com"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/deepblue129/color-names/issues"
+    },
+    "homepage": "https://github.com/deepblue129/color-names/",
+    "gitHead": "07b6e1967ccb65c15ae5c0102058757a0fbcb9d3",
+    "_id": "1500-color-names@1.0.1",
+    "_shasum": "5856750efe91c9ca42c5a065fd106ebeffa6cb9f",
+    "_from": ".",
+    "_npmVersion": "3.8.2",
+    "_nodeVersion": "5.9.0",
+    "_npmUser": {
+        "name": "deepblue129",
+        "email": "petrochukm@gmail.com"
+    },
+    "dist": {
+        "shasum": "5856750efe91c9ca42c5a065fd106ebeffa6cb9f",
+        "tarball": "https://registry.npmjs.org/1500-color-names/-/1500-color-names-1.0.1.tgz",
+        "integrity": "sha512-NO7UgAmRQ/nQ/oMPGqLXzUQOxNW/f9uZ7kLdwULsLUYLGUqHNQuqZ42P9vqkaLMNo1SXNmcg8GmPPkNZQ1ih+w==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFt/VSUdU8N7QLQahOTnb6bdW4KM00Vdu+uRdx5Y0hlAAiBmRA2rU+BgsTDHqVCnPbn+SdrtXqvfyVNmmoa+5TOmCw=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "deepblue129",
+            "email": "petrochukm@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-13-west.internal.npmjs.com",
+        "tmp": "tmp/1500-color-names-1.0.1.tgz_1458666144331_0.5799717870540917"
+    }
+}

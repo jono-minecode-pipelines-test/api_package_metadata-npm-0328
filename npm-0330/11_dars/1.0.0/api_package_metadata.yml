@@ -1,0 +1,49 @@
+{
+    "name": "11_dars",
+    "version": "1.0.0",
+    "description": "",
+    "main": "main.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "telegram-bot-bot"
+    ],
+    "author": {
+        "name": "Muzaffar"
+    },
+    "license": "MIT",
+    "_id": "11_dars@1.0.0",
+    "_nodeVersion": "14.16.0",
+    "_npmVersion": "7.6.3",
+    "dist": {
+        "integrity": "sha512-0/PPcA+aBJnP4U1ZuZZHIhpAKV/La61bVojmkwScTnidUrbEeAYKApuhH32Qe7lg9gtj3XKfmwwkWtYCOlzsVA==",
+        "shasum": "1bd8b4586a385fa8c6379403e25361a1db4e1d52",
+        "tarball": "https://registry.npmjs.org/11_dars/-/11_dars-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 403,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgVJS3CRA9TVsSAnZWagAA6WoQAIiJJpYdw45tAN513qfp\nGnyLZ/g+sD2Yw1fZvfjNnhs83/2v+saGu32ajUETL/VX1q9loFQBwSahEIBD\nz7Ujuz/OIOobQcEa4ovCYkm9AhrTxUHb29nX5+zbF07hjBgaG7VllFnWraE0\noGOQmRPbO5Zg/XsA6pbIRJyb4aRkkFtSsNQTesCkY1HHf6Bv09+lqF+UowZj\nLQ4KzNqUNazrBqwYqoVQZz5Pazx1l6fkjsxoU7Tm/zvnWJG5nMU16kEwmH+3\n+RzpG3hDRTRW42A8qkG3i/Wwq1SlZAMPhIwdF4C+M+dRCvUGCXGVOab4OEUo\nb9GsmfOupHBreCIWCMyTVlj4jdgk+yMzzU07HykioG8Q7YTrasnan8ZvArf2\nja54+p4xzymVzfHr77t4n0QwQmDwPnIU1dYhuc10FzoEnwiYcAJ9m0+kU4rL\ncVCCtB5+sYnsJ4wzgoWtcC/zA0qy70drXswKf2TV08gSvypBk9ZdxG6pHnRF\n6x2MWR+cBeGEt7zkWIq0CsITuAzr2xCNN0VuvvdVn3GYyv3woe3Fo3UEZbyN\n7QakmRdOJMBh+x+O4Jd72yo0ICQArV6PAzKzdFYkAyMly+wC5dGCWORzwknn\nR+aP8v14zqh9mET8a1Fej9W0uA8BSMu4hMzZLUVl8+FpFZo2WxA/LgAcistV\nuJ4D\r\n=zmgb\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCBsx9Ptl4ghzU7nwfQPZcZEsdCLTAQKV6TuowmcWU3DwIhAPYu3EVzTWYy134Mbw+xtX9OOF1061h/bGCaKyF4NtA5"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "muzaffar21",
+        "email": "ismatilaevmuzaffar6@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "muzaffar21",
+            "email": "ismatilaevmuzaffar6@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11_dars_1.0.0_1616155830776_0.36052378656686224"
+    },
+    "_hasShrinkwrap": false
+}

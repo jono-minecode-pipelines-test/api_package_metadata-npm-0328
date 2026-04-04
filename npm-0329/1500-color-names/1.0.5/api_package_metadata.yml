@@ -1,0 +1,63 @@
+{
+    "name": "1500-color-names",
+    "version": "1.0.5",
+    "description": "A list of color names and their hex values",
+    "main": "index.js",
+    "scripts": {
+        "test": "node test.js"
+    },
+    "files": [
+        "index.js"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "git+ssh://git@github.com/deepblue129/1500-color-names.git"
+    },
+    "keywords": [
+        "color-names",
+        "color-name",
+        "color",
+        "color-keyword",
+        "keyword"
+    ],
+    "author": {
+        "name": "Michael Petrochuk",
+        "email": "Petrochukm@gmail.com"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/deepblue129/1500-color-names/issues"
+    },
+    "homepage": "https://github.com/deepblue129/1500-color-names/",
+    "gitHead": "6d07e5fa91700bd28817007b8eff5e02da1a4856",
+    "_id": "1500-color-names@1.0.5",
+    "_shasum": "6aad07722c1fcb838c373497b416af11f214e800",
+    "_from": ".",
+    "_npmVersion": "3.8.8",
+    "_nodeVersion": "6.0.0",
+    "_npmUser": {
+        "name": "deepblue129",
+        "email": "petrochukm@gmail.com"
+    },
+    "dist": {
+        "shasum": "6aad07722c1fcb838c373497b416af11f214e800",
+        "tarball": "https://registry.npmjs.org/1500-color-names/-/1500-color-names-1.0.5.tgz",
+        "integrity": "sha512-8LMcqez0YiV4BEzLh10BIO5ZxYtdbFApFLEhyMmZPj2eyoGr2o2sactRkKyw0GBvTgjEJhAiSHd6L0NB3pIByg==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCUfAX0ugleiiQHx4MJuyT07zlIrYcO3ta9Nf0Ut536IgIgLc0izMXxCa9FQYG2mxSjIEYhkeW9yVgk80JKnYht+LE="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "deepblue129",
+            "email": "petrochukm@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-12-west.internal.npmjs.com",
+        "tmp": "tmp/1500-color-names-1.0.5.tgz_1462045535655_0.8314760432112962"
+    }
+}

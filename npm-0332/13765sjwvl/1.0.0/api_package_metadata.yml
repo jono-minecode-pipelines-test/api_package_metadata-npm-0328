@@ -1,0 +1,66 @@
+{
+    "name": "13765sjwvl",
+    "version": "1.0.0",
+    "description": "Generated solid packages",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "node index.js"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Kafiirr/koberious.git"
+    },
+    "license": "ISC",
+    "keywords": [
+        "infra",
+        "koberious",
+        "tampikober-framework",
+        "artificial-intelligence"
+    ],
+    "dependencies": {
+        "tampikober-framework": "^1.1.0"
+    },
+    "_id": "13765sjwvl@1.0.0",
+    "gitHead": "c1623d40802e597041199d09cf95fc0012aaa667",
+    "bugs": {
+        "url": "https://github.com/Kafiirr/koberious/issues"
+    },
+    "homepage": "https://github.com/Kafiirr/koberious#readme",
+    "_nodeVersion": "20.19.2",
+    "_npmVersion": "10.8.2",
+    "dist": {
+        "integrity": "sha512-5u+9ORs42YVTnBE2QDAPeTBDeToEbxcwqLPemVHthSAC/xVziLOpq5DUhvjlcuzH3qmzKJuYJbRtSOLtEXVG5g==",
+        "shasum": "3d0677db4ab5d40667a0bc6e4378741c4d1a8f65",
+        "tarball": "https://registry.npmjs.org/13765sjwvl/-/13765sjwvl-1.0.0.tgz",
+        "fileCount": 211,
+        "unpackedSize": 938838,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEQCIB0nwbjV/97ppGKFAHtaLX/X/QN9JOtmQ9Oya/vm+gA4AiAfaUDMz2KRjEyI3SPFjRKqfnol4q8YA8NvnHzSkFGYeg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kafir",
+        "email": "kafiirr.666@gmail.com",
+        "actor": {
+            "name": "kafir",
+            "email": "kafiirr.666@gmail.com",
+            "type": "user"
+        }
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kafir",
+            "email": "kafiirr.666@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/13765sjwvl_1.0.0_1750947957994_0.2515913751254786"
+    },
+    "_hasShrinkwrap": false
+}

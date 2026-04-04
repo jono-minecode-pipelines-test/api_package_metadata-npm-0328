@@ -1,0 +1,56 @@
+{
+    "name": "1405-core",
+    "version": "1.0.0",
+    "description": "Auth Token generation module",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/prashanthbyrapu/1405-core.git"
+    },
+    "keywords": [
+        "auth",
+        "tokens"
+    ],
+    "author": {
+        "name": "Prashanth"
+    },
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/prashanthbyrapu/1405-core/issues"
+    },
+    "homepage": "https://github.com/prashanthbyrapu/1405-core#readme",
+    "gitHead": "5ad59aa662e99134e2c0bcbeffc8071d7f04540a",
+    "_id": "1405-core@1.0.0",
+    "_shasum": "e7c6a4b6daee1288f0573cc4d5d11addf08bb005",
+    "_from": ".",
+    "_npmVersion": "3.8.3",
+    "_nodeVersion": "5.10.1",
+    "_npmUser": {
+        "name": "pbyrapu",
+        "email": "prashanth.byrapu@gmail.com"
+    },
+    "dist": {
+        "shasum": "e7c6a4b6daee1288f0573cc4d5d11addf08bb005",
+        "tarball": "https://registry.npmjs.org/1405-core/-/1405-core-1.0.0.tgz",
+        "integrity": "sha512-povRDZ3LqXKmlbhyfpGKWmwZV5JZnMDfFc13qvq/VWrnnBuAEhWWqmowVgzUci5g5shB51srH7AWVkazuEp2dQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDAUT/xqOXFzDDhg19mHPg1KbutRFSgUbdntrInZABffwIhAJC5WuAwcLIT7DoZrBbuf23AdqF3pJJFpk5mgroI75YB"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "pbyrapu",
+            "email": "prashanth.byrapu@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-16-east.internal.npmjs.com",
+        "tmp": "tmp/1405-core-1.0.0.tgz_1475930366541_0.6444862650241703"
+    }
+}

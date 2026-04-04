@@ -1,0 +1,50 @@
+{
+    "name": "1603wylkz1",
+    "version": "1.0.0",
+    "description": "this is wo de zhou kao zuo pin",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "niu",
+        "bi"
+    ],
+    "author": {
+        "name": "baba"
+    },
+    "license": "ISC",
+    "_id": "1603wylkz1@1.0.0",
+    "_npmVersion": "5.3.0",
+    "_nodeVersion": "8.2.1",
+    "_npmUser": {
+        "name": "qq876431817",
+        "email": "876431817@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-TWsKlbWq1EmSMI6ZMaAOVXBd0LawtZ8NicPC+/Jp0shBL4ZXhTMw7LUfYg8z9PLiYk7TPh0XPd0PRHgH7lEEsw==",
+        "shasum": "61c9cc90e035a9ca96e7b6a1d1afe5df224b59d9",
+        "tarball": "https://registry.npmjs.org/1603wylkz1/-/1603wylkz1-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 654,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJa+OK0CRA9TVsSAnZWagAAi/cP/079HkunqIE4fSQnnPI0\ncl3fUz30UyeEixRuV+qPujDRd5KLzaYWcBku2+qqRYTrXw9n2ju7teOxIYMP\n704IIJ1Tn2iYHy/MoENNZrsCKk19ZwxjaF2oRtAVMLS9q4ZX5CrKkw7ZRxfs\nuqFGO4KyuPXzK6c3mWLCkTGAG1hZ2SVRj4JLkjAaSlzpsJywQM0NoY8oc0Fx\nb1i5X1xiioXDxNF1Wtbwr6u3zj5qAkO3sYksBO/gPadO47mGhuVRAbaLGFoe\nyAR/dcKqnfdKI5zJXpWL7csJrfNbnu+9SmQ5EaVKJIY2dakak34oBoHpxgVm\nC0QVMIpLxC3zX5LPtBe2dgdZV6G2WAJOp1C34Tmo35mkUT2JMUpshAFWJ3E5\nd7q0uvI7nBQlIJF6l4U0Kzzt6zUxf3McSij7ZrPRSwQ0vCEfXdKUqY2SgV7t\nZ1RI1Z+y+hu61lsm7oU/ruqQUvYF/xjEMXxcvdpb1nHHjQwg5GuPLi2UfiAm\nGaxwaWNNT6q1Y//8Bi9RcUKNG5efVgBMUUkN8mBVtd6hbJTgMbW2WSyIWV5/\nPBaD5NRWHLMNDp8d0dpZak9ET7FdZa9yCSyMCjfrA3sC4gGXC2w/ovJt6ud7\nrQz3jJ33xQMcbup6cepiw7cyn8ogcTwN8P4DMQt5f1bmBed17hvKb82pPv+X\nsKqz\r\n=DhbX\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCICeWIBFmnYW7TjHNFpb53RCn9TJV/SsUTQK/H6rtjffJAiEAgqTN1wgkthaD/1bQmgpyPYrHZSkEbIKjJvofRBaGTqI="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "qq876431817",
+            "email": "876431817@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1603wylkz1_1.0.0_1526260404052_0.4894456898842088"
+    },
+    "_hasShrinkwrap": false
+}

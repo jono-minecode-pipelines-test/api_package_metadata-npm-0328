@@ -1,0 +1,51 @@
+{
+    "name": "1019exam",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bin": {
+        "treePra": "command.js"
+    },
+    "dependencies": {
+        "commander": "^6.1.0"
+    },
+    "_id": "1019exam@1.0.0",
+    "_nodeVersion": "14.5.0",
+    "_npmVersion": "6.14.5",
+    "dist": {
+        "integrity": "sha512-+zO6y3yFxup6MI3nOKBLclEHDDUZta+K3sKvvlIsk5BAZcqno4y2KoyhvdAFk+/cgh1/vhEdHcdQEtOJHkgsUg==",
+        "shasum": "d90bc078896fcf5ffcc9afc3ff7003a92469fc01",
+        "tarball": "https://registry.npmjs.org/1019exam/-/1019exam-1.0.0.tgz",
+        "fileCount": 11,
+        "unpackedSize": 2149,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfjP4QCRA9TVsSAnZWagAAprkP/3DoiFHLtBPGMeRZx3dy\nr/CGuBJt+FIPwhEXLWhMo/HzboSOrQAhtW8gKNDWA21XBO+y4aR8syLXnFLg\na4e+2ArtC6wZoAO1i30RBGO/oJIXb2DM6JeDrLtNnLUVn4WmpkttobEiEm20\nSPgxk+BTLXvrbcOnCsg4/HHfhIwwKBquNLAjiE0ul+ZZwRGaIknEQbOkPxEN\nylBiVDlHecAeLNiqmgr3mPx7vkpbOTqXjqkVAAt3Mr5Qc4jKBWZzf0NNGZi6\na4htxqLVbreOuuxLeRf6+Qf5uo7VkehxVlthKAg9LdX/LmOPvBXnQDYQFG4M\nGfHjKzJB7HIH+h6vlHhCF8Vp6cpgsG/Ool7M0Ts3vGu+c5R1VsnW258dSPCZ\n3ABfNE/i0mECD1wE1+ekbW0mFPKcOoS2DMSV0mKEokhr3zcVhQru+OFH9NEC\nuMkjtpL7mBg+qc6wgMOVhLQY9VYrIEqIW9YeuyJ9GH4BqD90wIpX1c5GBYoD\n3JWYVxnuBJRKQ758gnu5pIL+3AluJQNifMJmZwjcbzrTpa3UePWiPwIRb5Zo\nn+Sb6AUo+y2BPWSU6+xjnYsd61Rign72Ih1+F5ZftabL4s/PZv2WewttTqYA\nxBXJUUUnqQukJFdypqQ4nNDtmZsjiRilm42IyH72EdPzozQFT7Ks0A5P+CU6\nQF0S\r\n=KMkG\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDp6JhYmLYSPwKl+yZ/Ayz8ZHlVoHrHHLx4CAeXRkMRfAiEAmxfwJhOwx02DrftEsfINdf08UNVwcX/psisXXVyUKis="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "nancy007",
+            "email": "497701032@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "nancy007",
+        "email": "497701032@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1019exam_1.0.0_1603075599801_0.27122631866725744"
+    },
+    "_hasShrinkwrap": false
+}

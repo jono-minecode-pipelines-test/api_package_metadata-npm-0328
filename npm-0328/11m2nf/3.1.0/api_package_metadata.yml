@@ -1,0 +1,45 @@
+{
+    "name": "11m2nf",
+    "version": "3.1.0",
+    "description": "11m2nf",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "johnhernandez316f"
+    },
+    "license": "ISC",
+    "_id": "11m2nf@3.1.0",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-SIBd+rrA1qB19uOjsmCrjiUR2ilbUBiuJv8ZW74L6qc3WGkwWQ8nQUlxoKzBhWINIYEjgDZ6yA9vmqVV1EQbkw==",
+        "shasum": "bd6235add06a0d8b70364da5cff86fda662e958f",
+        "tarball": "https://registry.npmjs.org/11m2nf/-/11m2nf-3.1.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 1050,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCSb79Gfm0G0vLX1gToVrdXZLa5Nkj1yuOVckW718VvvwIgO1HGokb8jrWwlix7NmoIOM5P4u5y53IkvEO/7BrlpHo="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "johnhernandez316f",
+        "email": "johnhernandez316f@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "johnhernandez316f",
+            "email": "johnhernandez316f@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11m2nf_3.1.0_1683455272015_0.6061542886952489"
+    },
+    "_hasShrinkwrap": false
+}

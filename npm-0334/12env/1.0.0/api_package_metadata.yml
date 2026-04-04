@@ -1,0 +1,62 @@
+{
+    "name": "12env",
+    "version": "1.0.0",
+    "description": "Retrieve configuration from environment (process.env by default) for 12Factor node applications.",
+    "main": "index.js",
+    "scripts": {
+        "test": "node ./node_modules/mocha/bin/mocha"
+    },
+    "repository": {
+        "type": "git",
+        "url": "http://github.com/kentprimrose/12env"
+    },
+    "keywords": [
+        "12factor",
+        "environment",
+        "env",
+        "config",
+        "configuration",
+        "docker"
+    ],
+    "author": {
+        "name": "Kent Primrose",
+        "email": "KPrimrose@TheOpenWay.com",
+        "url": "http://KentPrimrose.com"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/kentprimrose/12env/issues"
+    },
+    "homepage": "https://github.com/kentprimrose/12env",
+    "devDependencies": {
+        "chai": "^2.3.0",
+        "mocha": "^2.2.4"
+    },
+    "gitHead": "b91fc3a7df3992178f396fd66cbc5b4d65eab789",
+    "_id": "12env@1.0.0",
+    "_shasum": "d919dae01bc2ad56cd026e77c702bb32530b6982",
+    "_from": ".",
+    "_npmVersion": "2.7.4",
+    "_nodeVersion": "0.12.2",
+    "_npmUser": {
+        "name": "krose",
+        "email": "KPrimrose@TheOpenWay.com"
+    },
+    "dist": {
+        "shasum": "d919dae01bc2ad56cd026e77c702bb32530b6982",
+        "tarball": "https://registry.npmjs.org/12env/-/12env-1.0.0.tgz",
+        "integrity": "sha512-bcYXU2aWxJ+rukOi24+WkmfpJ8Vt9v9BUMksFrGCp7j+VhHlRHNJip/yQ+c/w3uijww/wlCSUSYQYxzE6LsE/Q==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDcnUsb1qJUu8EwOAt4rrwpPjbrqVlJJxX7QB4xraZsbwIhAPlrR6RBxVURPI4+FV+BVp0KNPtVUNbo23XNMY8pC9TZ"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "krose",
+            "email": "KPrimrose@TheOpenWay.com"
+        }
+    ]
+}

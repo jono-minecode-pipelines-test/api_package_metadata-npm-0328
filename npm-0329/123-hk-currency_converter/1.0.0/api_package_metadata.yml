@@ -1,0 +1,52 @@
+{
+    "name": "123-hk-currency_converter",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "123-hk-currency_converter": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.18"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "123-hk-currency_converter@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-cPyEG3EJaOHl2r+yEc6grbZACvxk2aU6jtX/nd/vEv/3DlANiO2lVWHheGgDXlUlYqjRWsUd5wOyTG5bev0veg==",
+        "shasum": "ef953e4fd6bf3e084be17bc8e65fdeabb2d82052",
+        "tarball": "https://registry.npmjs.org/123-hk-currency_converter/-/123-hk-currency_converter-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15295,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCzIV9Jom7wQXscGTwc5b9+q84YcPBsQxXMYnMgn6L2/wIhAORUMJxzuBVKMrTDeHkUXVfD4WT50jpI4McV69XYQFlK"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "haniakhan",
+        "email": "hanikhan0202@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "haniakhan",
+            "email": "hanikhan0202@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/123-hk-currency_converter_1.0.0_1713471092551_0.4765043058376761"
+    },
+    "_hasShrinkwrap": false
+}

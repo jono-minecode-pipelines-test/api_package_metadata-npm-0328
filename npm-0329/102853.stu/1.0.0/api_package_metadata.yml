@@ -1,0 +1,51 @@
+{
+    "name": "102853.stu",
+    "version": "1.0.0",
+    "description": "node test",
+    "main": "server.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "node server.js"
+    },
+    "keywords": [
+        "node",
+        "javascript"
+    ],
+    "author": {
+        "name": "Viggo"
+    },
+    "license": "ISC",
+    "type": "commonjs",
+    "_id": "102853.stu@1.0.0",
+    "_nodeVersion": "24.4.0",
+    "_npmVersion": "11.4.2",
+    "dist": {
+        "integrity": "sha512-9rY/cNgeQV1vS9EGPCV9hYhFOYkm5NaAB1HX3q29o11IhCXlo+vGAN8mYkAzRQ1iRh5VPK2NSrP/h9Svf9xp7Q==",
+        "shasum": "e96bbddabd963efe6a1ae27235046469418fa6d5",
+        "tarball": "https://registry.npmjs.org/102853.stu/-/102853.stu-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1218,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIQCa7IRLADvKZ+Pk56hovrfVgVHG4cv00ujPNYtA5wtXOgIgZs7rhzyyOJn43vwlJeyIJZ4sjXKsQ3PZYzEuLYDA0jE="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "misteresque",
+        "email": "h20k0lost@hotmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "misteresque",
+            "email": "h20k0lost@hotmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/102853.stu_1.0.0_1764586525281_0.5186952623647925"
+    },
+    "_hasShrinkwrap": false
+}
