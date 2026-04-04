@@ -1,0 +1,123 @@
+{
+    "name": "1tp",
+    "version": "0.12.6",
+    "description": "One transport protocol to rule them all -- offering a net-like stream API on top of various communication protocols",
+    "main": "index.js",
+    "keywords": [
+        "transport",
+        "microminion",
+        "nat",
+        "udp",
+        "tcp",
+        "turn"
+    ],
+    "author": {
+        "name": "Nico Janssens",
+        "email": "nico.b.janssens@gmail.com"
+    },
+    "contributors": [
+        {
+            "name": "Thomas Delaet",
+            "email": "thomas@delaet.org"
+        }
+    ],
+    "license": "MIT",
+    "engines": {
+        "node": ">=4.0.0"
+    },
+    "dependencies": {
+        "chrome-dgram": "^3.0.1",
+        "chrome-net": "^3.3.0",
+        "freeice": "^2.2.0",
+        "hat": "0.0.3",
+        "ip": "^1.1.3",
+        "merge": "^1.2.0",
+        "mm-runtime-info": "0.0.2",
+        "nat-upnp": "^1.0.0",
+        "netstring-stream": "^0.1.2",
+        "public-ip": "^2.0.1",
+        "q": "^1.4.1",
+        "simple-peer": "6.0.7",
+        "socket.io-client": "^1.5.1",
+        "turn-js": "^0.4.2",
+        "winston": "^2.3.0",
+        "winston-debug": "^1.0.0",
+        "winston-browser": "^1.0.0",
+        "winston-meta-wrapper": "^1.2.0",
+        "wrtc": "^0.0.61"
+    },
+    "devDependencies": {
+        "apprtc-socket": "*",
+        "babel-preset-es2015": "^6.13.2",
+        "babelify": "^7.3.0",
+        "browserify": "^13.1.0",
+        "chai": "^3.5.0",
+        "chai-as-promised": "^6.0.0",
+        "envify": "^3.4.1",
+        "gulp": "^3.9.1",
+        "gulp-if": "^2.0.2",
+        "gulp-size": "^2.1.0",
+        "gulp-uglify": "^2.0.0",
+        "merge": "^1.2.0",
+        "mocha": "^3.1.2",
+        "publish": "^0.6.0",
+        "rimraf": "^2.5.4",
+        "through2": "^2.0.1",
+        "uglify-js": "^2.7.4",
+        "vinyl-buffer": "^1.0.0",
+        "vinyl-source-stream": "^1.1.0",
+        "yargs": "^6.3.0",
+        "yn": "^1.2.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git://github.com/microminion/1tp.git"
+    },
+    "scripts": {
+        "browserify": "gulp browserify",
+        "browserify-prod": "gulp browserify --production",
+        "test-node": "mocha test/*.unit.js test/streams/*.unit.js",
+        "clean-test-chrome-app": "rimraf test/browserify/chrome-app/bundle.js",
+        "clean-test-cordova-app": "rimraf test/browserify/cordova-app/www/js/bundle.js && rimraf test/browserify/cordova-app/platforms &&  rimraf test/browserify/cordova-app/plugins",
+        "clean": "rimraf build && rimraf node_modules && npm run clean-test-cordova-app && npm run clean-test-chrome-app",
+        "2npm": "publish"
+    },
+    "bugs": {
+        "url": "https://github.com/microminion/1tp/issues"
+    },
+    "homepage": "https://github.com/microminion/1tp#readme",
+    "_id": "1tp@0.12.6",
+    "_shasum": "c60308ceee4de90564e444e8884055af7b45e178",
+    "_from": ".",
+    "_npmVersion": "2.15.11",
+    "_nodeVersion": "4.4.5",
+    "_npmUser": {
+        "name": "nicoj",
+        "email": "nico.b.janssens@gmail.com"
+    },
+    "dist": {
+        "shasum": "c60308ceee4de90564e444e8884055af7b45e178",
+        "tarball": "https://registry.npmjs.org/1tp/-/1tp-0.12.6.tgz",
+        "integrity": "sha512-Zjvl2Jeb62A9tf653C7viTbS3dsp+f5nuaO5FFleCKcuXMEYcVL/u2jcC8hQlLf6ELELoaKODZcdQkkpjhmSHA==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFF4WHhEe0HMGgaehWj+5eRYhtWUgpKaEsVdxJ1GysPeAiAprR2Rm0PrWYWG4TGg1mk67rGwWIHOdD976/QylD//qw=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "nicoj",
+            "email": "nico.b.janssens@gmail.com"
+        },
+        {
+            "name": "tdelaet",
+            "email": "thomas@delaet.org"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-12-west.internal.npmjs.com",
+        "tmp": "tmp/1tp-0.12.6.tgz_1478613546244_0.7951701416168362"
+    }
+}

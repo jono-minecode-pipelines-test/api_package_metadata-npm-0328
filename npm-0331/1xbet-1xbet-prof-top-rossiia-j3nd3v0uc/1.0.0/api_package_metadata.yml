@@ -1,0 +1,46 @@
+{
+    "name": "1xbet-1xbet-prof-top-rossiia-j3nd3v0uc",
+    "version": "1.0.0",
+    "description": "1xbet-1xbet-prof-top-rossiia-j3nd3v0uc",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1xbet-1xbet-prof-top-rossiia-j3nd3v0uc@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-5FHxMmEPKpehqsAHmVPCcdaLDzJfowWE5jEF1l5J+JO552wdZE98s8Oe5YsMY92ZtIlC9WjuUOgE0rlBn1UAog==",
+        "shasum": "a6ffdfe431052bf7fc4b849510e139694cc19571",
+        "tarball": "https://registry.npmjs.org/1xbet-1xbet-prof-top-rossiia-j3nd3v0uc/-/1xbet-1xbet-prof-top-rossiia-j3nd3v0uc-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 6867,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCxcrt6ui8j7jhTehjc1/xL8+7LobaZSTGo0A3bkxoXHAIgSY0oErDLA6Tt8zU57WSVfvMJbjlJx2BRdA30mXchttI="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxJDACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmrQPw//dp3xK4kOVIe7PFD6RT9TuKKsbkC3IQqOkEV4oLaLh3eIRqtC\r\nC1WXKm74PljRPllNAS/+ZVcD/jV5H/aVVBlCjqoXEj+5Cevzbw7sgIlu5lqX\r\nITxdLxauoIPDoVcDOEY1+uGCGImLnUh6XtfUchgftIHoW0Q/p7T0aK6OiaZu\r\n/hGpU+KOPOvFwAQXxgtUCu2aHdKpxUNJWjVNBB5Gb3ivAr45x2KslUR9+bNc\r\n+LyO8+HM3+k6gsmwTlSx28oGsnbBRE+1hP9akBst2ZuPr9YCIHJVUMaBOntG\r\nZApvPGtFkfY2erSsXDjN98hIVuz97W6IzYlCrs8yD97mC64ayyTkQyHE3t54\r\nYFvWwU1y5NywE1oYnsyZsy5EhSsEGKa1m9BgXraDRJHkHKpK/DSg9GfjlC8w\r\nCQ8fNlj8i/HuNTgi0onFaMpKvt7CHgI/RCnX0o85CeuAjdXASiihMhEAjGPg\r\nRKkS83qPfkCiW+fe8WtrqfRzKI/YfRgd+Zkoid7rlD+tqbyMYPOBufIlYpjJ\r\nx9wENu6HWE/bJDK+r9pXgyojOv3sOD/upR9N3UDnA5B3/fD5K+q6w9xSKzOU\r\npTQoiF+p98XMaEczApowOPg8eJViu8vfSTFUNtMxdXb35m/U++mTU32B8l22\r\nL8nbR8uhqReU96qgfce/++wLW0n2UBVsalk=\r\n=4QKH\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "vollcmhhjufm",
+        "email": "vollcmhhjufm@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "vollcmhhjufm",
+            "email": "vollcmhhjufm@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1xbet-1xbet-prof-top-rossiia-j3nd3v0uc_1.0.0_1682117187364_0.7597963280202631"
+    },
+    "_hasShrinkwrap": false
+}

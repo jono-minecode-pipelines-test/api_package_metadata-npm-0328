@@ -1,0 +1,46 @@
+{
+    "name": "1xbet-guncel-giris-1-xbetgiristr-com-ml81t28ro",
+    "version": "1.0.0",
+    "description": "1xbet-guncel-giris-1-xbetgiristr-com-ml81t28ro",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1xbet-guncel-giris-1-xbetgiristr-com-ml81t28ro@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-eYvyJxw3gVudCb9oGmPKbUXZch/vpM4v+CRNIvkAc3tAMKQ5O7eTwYVa3CIJ89PSGI58TmbDoQ/Yyo+BUsbWWA==",
+        "shasum": "4eb924fe67d047012b4c7a6a1d8cd4792bd30fae",
+        "tarball": "https://registry.npmjs.org/1xbet-guncel-giris-1-xbetgiristr-com-ml81t28ro/-/1xbet-guncel-giris-1-xbetgiristr-com-ml81t28ro-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 7883,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCgE1k81gXvvthjN5N0f5RsCKQ1MC3hL/jSfFfZpRYxegIhAPOWnZ6ArhKMTNMjdCeMd8b+/WDLfWXPa/ZlXuIZ/JZB"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxHGACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpCBg/+NOCtTrsEhYEIYa+1ZU6oO3bHk8h367c4t//7Q5GFzwBjYwlC\r\npShPnzBh6aTm/LefVTBm6ENcfQAVSPAzadULrASmuCskxtA0k1jNHZnESLDd\r\nMNP+/F0IqUdDU2DSMNKOoZimMj3xBxE57G9ZdigDOp91/3AMvpfy4i1PsDOA\r\nxVxkpjR53VjYbZr8VT7kg7I06Vg02kgadUzoa1Lrs19k3KxpKWErA3JvrY+D\r\nTs9DqO/HtXhlIkL3FIhHaEYmN544LWlMgPjCDIutkfXplK/dfRLZG9LWbwU9\r\npy/jNO/f3HLwWAKIhSOMR6Vvm2+gWTj3DhFY2wuxZ1COpNVDha9IRDe8NKdf\r\nqvUDHa75YhjeX2f7aVkT+qYIV8DQSFLpHs+FUGnivHWe8p34YDZDWYl2fvSS\r\n66gwuqDxCPYLN2lAYw564fm88g7K3OuvPBuxxlZIsR0fF5ayyeWBlsnuvbYs\r\np2fBgvChutwu0rz3IE0FXGsGAAq0I8g7Co39hDnE9qLXBXliWhFYcpPuJ0sw\r\n/FkmxGxawHF79HF0/AxRYlrD9ArPBA93Ch0mB08Faw2DRdn/2x148FV3UzrB\r\n6Cn6pwxRg0HfoXfgQvxdwOjBJCYcIH+uogiKj+N+ODzq1GpHi9jd3Qdj8MBP\r\nCNYYoRM813pg88Uz2XIiIciTTITzlvC9PtM=\r\n=muGL\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "xkdywiyvxmck",
+        "email": "xkdywiyvxmck@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "xkdywiyvxmck",
+            "email": "xkdywiyvxmck@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1xbet-guncel-giris-1-xbetgiristr-com-ml81t28ro_1.0.0_1682117062165_0.6158611718747777"
+    },
+    "_hasShrinkwrap": false
+}

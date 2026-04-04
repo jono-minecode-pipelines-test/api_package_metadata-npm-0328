@@ -1,0 +1,46 @@
+{
+    "name": "1xbet-bonus-piatnitsa-win-app-ru-j4rx7ih4l",
+    "version": "1.0.0",
+    "description": "1xbet-bonus-piatnitsa-win-app-ru-j4rx7ih4l",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1xbet-bonus-piatnitsa-win-app-ru-j4rx7ih4l@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-VPbrVQNd6BoCQ/9VKypdZac9zLUXEwPfL218K3m0dXRB5+mxMztWy6SLhe3oF1kkBGTkwtjTMn+VOEJSVlFidg==",
+        "shasum": "11fa52819177d382802fdce176e74f71b4434498",
+        "tarball": "https://registry.npmjs.org/1xbet-bonus-piatnitsa-win-app-ru-j4rx7ih4l/-/1xbet-bonus-piatnitsa-win-app-ru-j4rx7ih4l-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 5746,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAqEvfajhHR/crXdhmsiz4Wc4uS723/ZFh+w1VqY4ONwAiEAirQ01kWuJg8rnvANuTUKjBCDVTDVJrPrFNxgUlEcdcw="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxJ2ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqdGRAAnWBvJM3NXS0SWBIfbfL5sf4QGwEvr8Gew6nW1ZBydZvGs87x\r\nvmj73igFnMkCdmExOEhbGL8XCrMZZXQA80o9DMPJ8+S2FPEkZA5Oh5L+Wy7U\r\n3mQkBOMca28lnpkCCchbFZBd2h1CMVqWtOuPwodxJIXkuaIvplnELBeujyRK\r\nhm8Hxszxum+Tg0EEVsbK8hoSxJAmNqEcnBjbToMWT8bHWZl3xdB/KqSA3ig0\r\n7gYYh0+Gksos7gMp1Lr6Z4AgMaiDoWzLNRvrO2LQUiiVXDqBiObBvZ2rQs3U\r\nUnD73kcxgzUxElj06kAkc8Wlf0UQN1kGdNzW2/2n5v63qMVdCp9c6U4mfzDY\r\npBb/kKuGNQV4bUU2yO8a9fI6k7k03W81Qif3hGtHbEeWrbjLPcKy9ldK5KFi\r\neT9jKbwhpbW+1VLgSxN5WmoO/+81cYQquYiUcaqdFBZ9Li34IGqUca4WyH0v\r\nIK6cw9TKvuNKVqeJ5Xxwqds0y7YvDfF1EwVWBH94QYxAW0DUvpJEcmWdPgi7\r\nxVGswjjXKPg6Go5pLS/DDDJM9qiT4/uRs5d0vAKKG8vd25h09syZBg5rjb93\r\nok2MtCcyD20WuIW46mN3D2dtvmaLM04FhKE8O3PEkkoRExfabwHQ40y3KMkg\r\nnD3WlIL3SJGyu0PnbgmdH0Bb/zoGZmkpJew=\r\n=pbI2\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "grpxguuwijjv",
+        "email": "grpxguuwijjv@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "grpxguuwijjv",
+            "email": "grpxguuwijjv@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1xbet-bonus-piatnitsa-win-app-ru-j4rx7ih4l_1.0.0_1682117238853_0.793123926967944"
+    },
+    "_hasShrinkwrap": false
+}

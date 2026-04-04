@@ -1,0 +1,94 @@
+{
+    "name": "1tp",
+    "version": "0.3.0",
+    "description": "One transport protocol to rule them all -- offering a net-like stream API on top of various communication protocols",
+    "main": "index.js",
+    "keywords": [
+        "transport",
+        "microminion",
+        "nat",
+        "udp",
+        "tcp",
+        "turn"
+    ],
+    "author": {
+        "name": "Nico Janssens",
+        "email": "nico.b.janssens@gmail.com"
+    },
+    "contributors": [
+        {
+            "name": "Thomas Delaet",
+            "email": "thomas@delaet.org"
+        }
+    ],
+    "license": "MIT",
+    "engines": {
+        "node": ">=4.0.0"
+    },
+    "dependencies": {
+        "hat": "0.0.3",
+        "merge": "^1.2.0",
+        "nat-upnp": "^1.0.0",
+        "netstring": "^0.3.0",
+        "netstring-stream": "^0.1.2",
+        "public-ip": "^1.1.0",
+        "q": "^1.4.1",
+        "socket.io-client": "1.4.5",
+        "turn-js": "*",
+        "winston": "^2.2.0",
+        "winston-meta-wrapper": "^1.0.0"
+    },
+    "devDependencies": {
+        "apprtc-socket": "*",
+        "chai": "^3.5.0",
+        "chai-as-promised": "^5.2.0",
+        "merge": "^1.2.0",
+        "mocha": "^2.4.5",
+        "publish": "^0.6.0",
+        "through2": "^0.6.5",
+        "yargs": "^3.32.0",
+        "yn": "^1.2.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git://github.com/microminion/1tp.git"
+    },
+    "scripts": {
+        "2npm": "publish",
+        "test": "mocha test/*.unit.js test/streams/*.unit.js"
+    },
+    "bugs": {
+        "url": "https://github.com/microminion/1tp/issues"
+    },
+    "homepage": "https://github.com/microminion/1tp#readme",
+    "_id": "1tp@0.3.0",
+    "_shasum": "bae0e44bb5ae9cce8a42bf672eb19d9443f409a6",
+    "_from": ".",
+    "_npmVersion": "2.15.8",
+    "_nodeVersion": "4.4.5",
+    "_npmUser": {
+        "name": "nicoj",
+        "email": "nico.b.janssens@gmail.com"
+    },
+    "dist": {
+        "shasum": "bae0e44bb5ae9cce8a42bf672eb19d9443f409a6",
+        "tarball": "https://registry.npmjs.org/1tp/-/1tp-0.3.0.tgz",
+        "integrity": "sha512-RNkDtkD1ywXlWwDcAGied5FPY3BW4IPPwe5O+jyi7h9k3U1iGuie1QjUoT10Tw9bbmAG34pHSD6h5OoONLWbPw==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCQv6abKUwVWhqKqJ6rbneE1+6b8ryZT5RaAMzMG+GrzgIgZE6W9DD/+VYpIiXeJ5DTkJQi3SvUQ2Tajr+JTtUqHSg="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "nicoj",
+            "email": "nico.b.janssens@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-16-east.internal.npmjs.com",
+        "tmp": "tmp/1tp-0.3.0.tgz_1469644765166_0.5914426466915756"
+    }
+}

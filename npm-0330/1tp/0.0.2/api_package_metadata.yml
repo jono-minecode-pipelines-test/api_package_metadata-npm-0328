@@ -1,0 +1,87 @@
+{
+    "name": "1tp",
+    "version": "0.0.2",
+    "description": "One transport protocol to rule them all -- offering socket abstraction on top of various communication protocols",
+    "main": "index.js",
+    "keywords": [
+        "transport",
+        "microminion",
+        "nat",
+        "udp",
+        "tcp",
+        "turn"
+    ],
+    "author": {
+        "name": "Nico Janssens",
+        "email": "nico.b.janssens@gmail.com"
+    },
+    "contributors": [
+        {
+            "name": "Thomas Delaet",
+            "email": "thomas@delaet.org"
+        }
+    ],
+    "license": "MIT",
+    "engines": {
+        "node": ">=4.0.0"
+    },
+    "dependencies": {
+        "debug": "^2.2.0",
+        "hat": "0.0.3",
+        "merge": "^1.2.0",
+        "nat-upnp": "^1.0.0",
+        "netstring-stream": "^0.1.2",
+        "public-ip": "^1.1.0",
+        "q": "^1.4.1",
+        "socket.io-client": "1.4.5",
+        "turn-js": "^0.3.4"
+    },
+    "devDependencies": {
+        "chai": "^3.5.0",
+        "chai-as-promised": "^5.2.0",
+        "mocha": "^2.4.5",
+        "yargs": "^3.32.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git://github.com/MicroMinion/1tp.git"
+    },
+    "scripts": {
+        "test": "mocha test/*.unit.js"
+    },
+    "gitHead": "0458644baf4f6d6c622cf85dca624843c3b6c7a0",
+    "bugs": {
+        "url": "https://github.com/MicroMinion/1tp/issues"
+    },
+    "homepage": "https://github.com/MicroMinion/1tp#readme",
+    "_id": "1tp@0.0.2",
+    "_shasum": "b29137a1f61fc78fc393998217e7db9e009bdc82",
+    "_from": ".",
+    "_npmVersion": "3.9.3",
+    "_nodeVersion": "6.2.1",
+    "_npmUser": {
+        "name": "nicoj",
+        "email": "nico.b.janssens@gmail.com"
+    },
+    "dist": {
+        "shasum": "b29137a1f61fc78fc393998217e7db9e009bdc82",
+        "tarball": "https://registry.npmjs.org/1tp/-/1tp-0.0.2.tgz",
+        "integrity": "sha512-ZJM6B4mLoSJdFnkODxiR1ckkgIJbmQJxSR1s47w51Min0s+l4BycXg3AHZzr1mJ/cuTFXgHniEoOegv+POe/7A==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGrOH6T34rwmvGgdjZHXxUNC1RnT4FyhxlrmwavIkxINAiEAp2lxRxPNmr9gSKg045vlBF04o/Geb31ShX/qBSXfPBE="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "nicoj",
+            "email": "nico.b.janssens@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-16-east.internal.npmjs.com",
+        "tmp": "tmp/1tp-0.0.2.tgz_1465934732581_0.3097946192137897"
+    }
+}
