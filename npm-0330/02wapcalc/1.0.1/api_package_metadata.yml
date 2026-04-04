@@ -1,0 +1,47 @@
+{
+    "name": "02wapcalc",
+    "version": "1.0.1",
+    "description": "\u4e00\u6b3e\u8ba9\u4f60\u6b32\u7f62\u6012\u80fd\u7684\u8ba1\u7b97\u5668\u795e\u5668",
+    "main": "./lib/calc.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "very good",
+        "great"
+    ],
+    "author": {
+        "name": "lizzy"
+    },
+    "license": "ISC",
+    "_id": "02wapcalc@1.0.1",
+    "_shasum": "6867f8fdf3b8378e06f63881591f0a1c3ccdff3d",
+    "_from": ".",
+    "_npmVersion": "3.10.9",
+    "_nodeVersion": "6.9.2",
+    "_npmUser": {
+        "name": "zrlizzy",
+        "email": "297425637@qq.com"
+    },
+    "dist": {
+        "shasum": "6867f8fdf3b8378e06f63881591f0a1c3ccdff3d",
+        "tarball": "https://registry.npmjs.org/02wapcalc/-/02wapcalc-1.0.1.tgz",
+        "integrity": "sha512-+/CDdTF9EvF1iBo+fCN1JTAkd9c3S1VS0Jma6yAjc2nSR4eEcdjP5ENLweRXyXO8W7CSY5tJYoAPrCvOSWOuTA==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDHitALYXoyO6fpeD3W68YU8xzvJBVQ3Ew2i8H8RcbxVAiAqgQ7IvNftQ3h453+ypjNH4HuisbJI/VYHd8FHdidO7w=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "zrlizzy",
+            "email": "297425637@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02wapcalc-1.0.1.tgz_1507525512747_0.07063676486723125"
+    }
+}
